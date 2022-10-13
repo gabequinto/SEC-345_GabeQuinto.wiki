@@ -56,3 +56,12 @@ Magnitude of impact: How heavily the risk in question will affect the organizati
 * Risks: A risk evaluation for the potential risk against each threat
 * Impact: The potential impact on each asset in the event of an attack
 * Likelihood: How likely an attack will occur 
+
+###### Function Recovery Plan Creation
+* Creating a disaster recovery team
+* Performing a risk analysis
+* Performing a business impact analysis
+* Creating a disaster recovery plan
+* Preparing documentation
+* Testing the plan
+* After-action reporting
